@@ -27,8 +27,9 @@ images/
 ```
 
 ## Dashboard Preview
-
+https://github.com/DhanushsriPrabhakaran/heart-disease-risk-analysis/blob/main/images/Dashboard.png
 https://github.com/DhanushsriPrabhakaran/heart-disease-risk-analysis/blob/main/images/Age%20Histogram.png?raw=true
+https://github.com/DhanushsriPrabhakaran/heart-disease-risk-analysis/blob/main/images/Clinical%20Insights%20Dashboard.png
 
 ## Research Paper
 IEEE-format paper included in the repository.
